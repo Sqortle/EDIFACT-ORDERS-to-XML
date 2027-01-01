@@ -1,5 +1,7 @@
 # EDIFACT (ORDERS) to XML Converter
 
+> Written as a task during my internship. It was never used in production, and the repository contains no customer data.
+
 This Python script implements the `XMLConverter` class, an object-oriented solution for transforming raw **EDIFACT ORDERS** messages into a structured XML format. It extracts critical order details, line items, and pricing information, ensuring the output XML is clean and hierarchical.
 
 ## Important Note
